@@ -36,7 +36,7 @@ This repository is the **public product website**, one-line installers and print
 
 ## Live demo
 
-**[pharma.zyvor.dev](https://pharma.zyvor.dev)** is a shared, read-only demo on synthetic data (details and sign-in on the [Try it](https://zyvorai.github.io/zyvor-pharma-qms-site/try/#live) page). It may be reset or changed at any time and is not for real data.
+**[pharma.zyvor.dev](https://pharma.zyvor.dev)** is a shared, read-only demo on synthetic data (details and sign-in on the [Try it](https://zyvorai.github.io/zyvor-pharma-qms-site/try/#live) page). It may be reset or changed at any time and is not for real data. The demo was returning HTTP 404 when checked on 2026-12-25.
 
 ## What it covers
 
@@ -58,8 +58,6 @@ Native **macOS** (`PharmaQMS.app`) and **Windows** (`PharmaQMS.exe`) launchers, 
 
 ```bash
 # Mac or Linux — for when a site release publishes the install bundle
-
-[Client overview (PDF)](docs/Zyvor-Pharma-QMS-Client-Overview.pdf)
 curl -fsSL https://github.com/zyvorai/zyvor-pharma-qms-site/releases/latest/download/get.sh | sh -s -- up
 ```
 
@@ -68,7 +66,7 @@ curl -fsSL https://github.com/zyvorai/zyvor-pharma-qms-site/releases/latest/down
 & ([scriptblock]::Create((irm https://github.com/zyvorai/zyvor-pharma-qms-site/releases/latest/download/get.ps1))) up
 ```
 
-Full walkthrough: **[Try it](https://zyvorai.github.io/zyvor-pharma-qms-site/try/)**. The product source is private.
+Full walkthrough: **[Try it](https://zyvorai.github.io/zyvor-pharma-qms-site/try/)** · [Client overview (PDF)](docs/Zyvor-Pharma-QMS-Client-Overview.pdf). The product source is private.
 
 ---
 
@@ -121,7 +119,7 @@ Rebuild: `python3 scripts/gen-graphics.py && ./scripts/render-social.sh && node 
 |---|---|
 | [assets/og.png](assets/og.png) | Link previews (1200×630) |
 | [docs/assets/social-preview.png](docs/assets/social-preview.png) | Docs / GitHub social |
-| [assets/banner-light.svg](assets/banner-light.svg) / [banner-dark.svg](assets/banner-dark.svg) | README hero |
+| [assets/banner-light.svg](assets/banner-light.svg) / [banner-dark.svg](assets/banner-dark.svg) | Banner art |
 
 ---
 
