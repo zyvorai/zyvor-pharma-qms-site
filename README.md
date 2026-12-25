@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Zyvor Pharma QMS: batch to release for manufacturers" width="100%">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Pharma QMS: batch to release for manufacturers">
 
 <p>
   <img alt="Status: pilot-ready" src="https://img.shields.io/badge/status-pilot--ready-0071e3?style=flat-square">
