@@ -113,16 +113,6 @@ Rebuild: `python3 scripts/gen-graphics.py && ./scripts/render-social.sh && node 
 
 ---
 
-## Social / Open Graph
-
-| Asset | Use |
-|---|---|
-| [assets/og.png](assets/og.png) | Link previews (1200×630) |
-| [docs/assets/social-preview.png](docs/assets/social-preview.png) | Docs / GitHub social |
-| [assets/banner-light.svg](assets/banner-light.svg) / [banner-dark.svg](assets/banner-dark.svg) | Banner art |
-
----
-
 ## Contact
 
 sales@zyvor.dev · security@zyvor.dev

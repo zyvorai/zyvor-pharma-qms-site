@@ -26,3 +26,11 @@ See [`../resources/`](../resources/) — executive, pilot, modules, markets, sec
 node scripts/build-pdfs.mjs         # resources/*.pdf from resources/src
 ./scripts/site-check.sh
 ```
+
+## Social / Open Graph
+
+| Asset | Use |
+|---|---|
+| [assets/og.png](../assets/og.png) | Link previews (1200×630) |
+| [docs/assets/social-preview.png](assets/social-preview.png) | Docs / GitHub social |
+| [assets/banner-light.svg](../assets/banner-light.svg) / [banner-dark.svg](../assets/banner-dark.svg) | Banner art |
