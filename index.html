@@ -51,8 +51,7 @@
   <h1>Batch to release for <em>manufacturers.</em></h1>
   <p class="lede"><strong>One spine for manufacturing, laboratory and QA</strong> — with modules for India Schedule M, US FDA and EU GMP. Electronic records for pilot evaluation. <strong>Not validated. Not 21 CFR Part 11.</strong> Distinct from retail Zyvora Pharmacy.</p>
   <div class="cta">
-    <a class="btn primary" href="https://pharma.zyvor.dev" rel="noopener">Live demo (read-only)</a>
-    <a class="btn" href="try/">Run it on your computer</a>
+    <a class="btn primary" href="try/">Run it on your computer</a>
     <a class="btn" href="pilot/">See the pilot plan</a>
     <a class="btn" href="modules/">Browse modules</a>
     <a class="btn" href="markets/">India · US · EU</a>
@@ -63,7 +62,7 @@
     <li>Self-hosted</li>
     <li class="ok">84 catalogue entries</li>
     <li class="ok">India / US / EU</li>
-    <li class="ok">Live demo, read-only</li>
+    <li class="warn">Hosted demo offline</li>
     <li class="warn">Synthetic / demo data</li>
     <li class="warn">Not validated</li>
     <li class="warn">Not Part 11</li>
@@ -95,7 +94,7 @@
 </section>
 
 <section id="see" class="tint">
-  <div class="center"><p class="kicker">See it</p><h2>The release spine, on screen.</h2><p class="sub">Screens from an older pilot build running on a demo database with synthetic data; the current build has more modules than these captures show. Not a validated system. <a href="https://pharma.zyvor.dev" rel="noopener">Open the live demo</a> to see the current one.</p></div>
+  <div class="center"><p class="kicker">See it</p><h2>The release spine, on screen.</h2><p class="sub">Screens from an older pilot build running on a demo database with synthetic data; the current build has more modules than these captures show. Not a validated system.</p></div>
   <div class="controls">
     <div class="seg" role="radiogroup" aria-label="Screen" data-key="view">
       <button type="button" role="radio" aria-checked="true" data-value="dashboard">Overview</button>
@@ -213,7 +212,7 @@
   <details><summary>Can we use it for regulated batch release?</summary><p>Not without your own validation programme. The product itself is not validated for regulated release decisions.</p></details>
   <details><summary>Does it cover India, US and EU?</summary><p>Yes as pilot electronic-record modules (APQR/APR/PQR, PV, FAR, QP, serialization, GDP, licences, and more), plus a Revised Schedule M readiness checklist for self-assessment. It does not connect to live regulatory gateways and makes no compliance determination.</p></details>
   <details><summary>Does the AI release batches or file to regulators?</summary><p>No. Assistants are propose-only: they draft deviation, CAPA, OOS, CoA, complaint, change, APQR and inspection text, or explain release gaps / answer ask-this-batch. A person must accept, edit or reject. No model is GMP-validated. Set <code>PHARMA_AI_MODE=off</code> to disable generative drafts.</p></details>
-  <details><summary>Is there a live demo?</summary><p>Yes: <a href="https://pharma.zyvor.dev" rel="noopener">pharma.zyvor.dev</a>, shared, read-only and on synthetic data. Sign-in details are on the <a href="try/#live">Try it</a> page. It may be reset or changed at any time and is not for real data.</p></details>
+  <details><summary>Is there a live demo?</summary><p>Not at the moment: the hosted demo is offline. <a href="contact/?topic=demo">Ask for a walkthrough</a>.</p></details>
   <details><summary>Where does our data live?</summary><p>On infrastructure you run: PostgreSQL behind the Go API. Desktop launchers, compose, FluxVM, k3s or Windows/WSL.</p></details>
   <details><summary>Can I see the source?</summary><p>The product source is private. This repository is the public website only — no application source. Ask sales what we can share with evaluators.</p></details>
 </section>
@@ -227,7 +226,7 @@
 
 <footer>
   <div class="cols">
-    <div><h3>Product</h3><a href="https://pharma.zyvor.dev" rel="noopener">Live demo</a><a href="try/">Try it</a><a href="#modules">Modules</a><a href="markets/">Markets</a><a href="#deploy">Deploy</a><a href="pilot/">Pilot</a><a href="#resources">PDFs</a></div>
+    <div><h3>Product</h3><a href="try/">Try it</a><a href="#modules">Modules</a><a href="markets/">Markets</a><a href="#deploy">Deploy</a><a href="pilot/">Pilot</a><a href="#resources">PDFs</a></div>
     <div><h3>Trust</h3><a href="#honest">Honest limits</a><a href="security/">Security</a><a href="docs/INTENDED-USE.md">Intended use</a><a href="#faq">FAQ</a><a href="mailto:security@zyvor.dev">Report a vulnerability</a></div>
     <div><h3>Zyvor AI Labs</h3><a href="https://zyvor.dev">zyvor.dev</a><a href="https://zyvorai.github.io/zyvor-pharma-site/">Zyvora Pharmacy (retail)</a><a href="contact/">Contact sales</a></div>
   </div>

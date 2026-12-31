@@ -8,7 +8,7 @@
 ## On the website
 
 - [Home](https://zyvorai.github.io/zyvor-pharma-qms-site/)
-- [Try it](https://zyvorai.github.io/zyvor-pharma-qms-site/try/), including the [live demo](https://pharma.zyvor.dev) (shared, read-only, synthetic data)
+- [Try it](https://zyvorai.github.io/zyvor-pharma-qms-site/try/) (the hosted demo is offline at the moment)
 - [Modules](https://zyvorai.github.io/zyvor-pharma-qms-site/modules/) (84 catalogue entries: 73 modules + 11 AI assistants, release v0.1.0)
 - [Markets](https://zyvorai.github.io/zyvor-pharma-qms-site/markets/)
 - [Pilot](https://zyvorai.github.io/zyvor-pharma-qms-site/pilot/)

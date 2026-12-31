@@ -13,7 +13,6 @@
 
 <p>
   <a href="https://zyvorai.github.io/zyvor-pharma-qms-site/"><img alt="Website" src="https://img.shields.io/badge/Website-0071e3?style=for-the-badge"></a>
-  <a href="https://pharma.zyvor.dev"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-34c759?style=for-the-badge"></a>
   <a href="https://zyvorai.github.io/zyvor-pharma-qms-site/try/"><img alt="Try it" src="https://img.shields.io/badge/Try%20it-0071e3?style=for-the-badge"></a>
   <a href="docs/README.md"><img alt="Docs" src="https://img.shields.io/badge/Docs-0071e3?style=for-the-badge"></a>
   <a href="resources/PharmaQMS-Executive-overview.pdf"><img alt="PDF pack" src="https://img.shields.io/badge/PDFs-86868b?style=for-the-badge"></a>
@@ -36,7 +35,7 @@ This repository is the **public product website**, one-line installers and print
 
 ## Live demo
 
-**[pharma.zyvor.dev](https://pharma.zyvor.dev)** is a shared, read-only demo on synthetic data (details and sign-in on the [Try it](https://zyvorai.github.io/zyvor-pharma-qms-site/try/#live) page). It may be reset or changed at any time and is not for real data. The demo was returning HTTP 404 when checked on 2026-12-25.
+The hosted demo is offline at the moment. For a walkthrough, write to sales@zyvor.dev.
 
 ## What it covers
 
