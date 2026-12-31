@@ -6,7 +6,6 @@
 
 - Evaluate batch → laboratory → QA → release workflows with **synthetic or non-regulated demonstration data**
 - Explore India / US / EU / abroad **market module stubs** (APQR, PV, FAR, QP, serialization, GDP, licences, …) and the Revised Schedule M **readiness checklist** as a self-assessment aid
-- Look at the shared, read-only **live demo** at pharma.zyvor.dev (synthetic data, may be reset or changed at any time)
 - Self-host on desktop launchers, compose, FluxVM, k3s or Windows/WSL for an internal pilot (single node, not production-hardened)
 - Evaluate document control, training, workflow reminders, trends/SPC, equipment/PM and the supplier portal with demonstration data
 - Run with **strict authentication** (password + optional TOTP, passkeys, OIDC / SAML single sign-on) for an internal pilot; the default mode trusts client identity headers, must never be exposed to others, and is for synthetic data only
